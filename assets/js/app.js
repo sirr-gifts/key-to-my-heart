@@ -1,9 +1,7 @@
-/* سرّ | SIRR — قالب «مفتاح قلبي» · نسخة تجريبية */
+/* سرّ | SIRR — قالب «مفتاح قلبي» ·  */
 (function () {
   'use strict';
-
-  var WA_NUMBER = '201125516289';
-  var WA_TEXT = 'عايز قالب مفتاح قلبي من سرّ';
+  var CONTACT_URL = 'https://ig.me/m/sirr_gifts';
 
   function $(id) { return document.getElementById(id); }
 
@@ -94,18 +92,17 @@
     });
   }
 
-  function setWaLinks() {
-    var href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(WA_TEXT);
+  function setContactLinks() {
     ['wa', 'wa2'].forEach(function (id) {
-      var el = $(id);
-      if (el) el.setAttribute('href', href);
+      var el = document.getElementById(id);
+      if (el) el.setAttribute('href', CONTACT_URL);
     });
   }
 
   function init() {
     document.body.style.overflow = 'hidden';
     initPlayer();
-    setWaLinks();
+    setContactLinks();
     $('key').addEventListener('click', unlock);
     $('cover').addEventListener('click', function (e) {
       if (e.target === $('cover') || e.target.closest('.cover__in')) unlock();

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   سرّ | SIRR — قالب «مفتاح قلبي» (نسخة تجريبية)
+   سرّ | SIRR — قالب «مفتاح قلبي» ()
    ========================================================================== */
 
 :root{
@@ -29,16 +29,7 @@ body{
 }
 img{ display:block; max-width:100%; }
 button{ font:inherit; color:inherit; }
-a{ color:inherit; }
-
-/* ------------------------------- ثابت فوق ------------------------------- */
-.demo-badge{
-  position:fixed; top:calc(env(safe-area-inset-top,0px) + 12px); right:14px; z-index:80;
-  font-size:11.5px; padding:6px 11px; border-radius:999px;
-  color:var(--wine); background:rgba(253,249,240,.82);
-  border:1px solid rgba(191,148,64,.45);
-  backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
-}
+a{ color:inherit; }.demo-badge{position:static;display:block;width:max-content;max-width:calc(100% - 28px);margin:0 auto 2px;font:500 10px/1.2 'Cairo',system-ui,sans-serif;text-align:center;white-space:normal;padding:6px 11px;border-radius:999px;color:var(--wine);background:rgba(253,249,240,.82);border:1px solid rgba(191,148,64,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .player{
   position:fixed; top:calc(env(safe-area-inset-top,0px) + 12px); left:14px; z-index:80;
   display:inline-flex; align-items:center; gap:8px;
